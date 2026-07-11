@@ -1,0 +1,10 @@
+# Model weights — too large for GitHub (310 MB) and not needed for the site
+kokoro-v1.0.onnx
+voices-v1.0.bin
+
+# Local render artifacts / scratch
+*.wav
+sample_*.mp3
+_smoke.py
+render.log
+__pycache__/

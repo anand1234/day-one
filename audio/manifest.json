@@ -1,0 +1,1217 @@
+{
+  "voice": "af_heart",
+  "speed": 0.92,
+  "scenes": [
+    {
+      "id": "00",
+      "year": "OPEN",
+      "title": "Cold Open \u2014 A Door Becomes a Desk",
+      "act": 0,
+      "clips": [
+        {
+          "file": "audio/scene00_00.mp3",
+          "text": "In 1994, a thirty-year-old quit a comfortable job on Wall Street to sell books on something most people had never used.",
+          "para": 0,
+          "dur": 8.28
+        },
+        {
+          "file": "audio/scene00_01.mp3",
+          "text": "Three years later, his company went public, and he did something that would become a ritual: he wrote a letter to his shareholders.",
+          "para": 0,
+          "dur": 7.59
+        },
+        {
+          "file": "audio/scene00_02.mp3",
+          "text": "He would write one every year for twenty-four years.",
+          "para": 1,
+          "dur": 2.71
+        },
+        {
+          "file": "audio/scene00_03.mp3",
+          "text": "Read together, they are not really investor relations.",
+          "para": 1,
+          "dur": 3.2
+        },
+        {
+          "file": "audio/scene00_04.mp3",
+          "text": "They are one long argument, about time, about customers, about invention, about how a company stays young.",
+          "para": 1,
+          "dur": 6.7
+        },
+        {
+          "file": "audio/scene00_05.mp3",
+          "text": "This is that argument, from the first page to the last.",
+          "para": 1,
+          "dur": 3.22
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "year": "1997",
+      "title": "The Letter He Never Stopped Sending",
+      "act": 1,
+      "clips": [
+        {
+          "file": "audio/scene01_00.mp3",
+          "text": "The first letter is a manifesto disguised as a financial report.",
+          "para": 0,
+          "dur": 4.54
+        },
+        {
+          "file": "audio/scene01_01.mp3",
+          "text": "Bezos tells his new shareholders, in effect: we will be misunderstood, and that is the plan.",
+          "para": 0,
+          "dur": 5.65
+        },
+        {
+          "file": "audio/scene01_02.mp3",
+          "text": "The company will optimize for its position in ten years, not ten weeks.",
+          "para": 0,
+          "dur": 4.35
+        },
+        {
+          "file": "audio/scene01_03.mp3",
+          "text": "It will obsess over customers rather than competitors.",
+          "para": 0,
+          "dur": 3.29
+        },
+        {
+          "file": "audio/scene01_04.mp3",
+          "text": "It will favor cash flow over the earnings Wall Street prefers to applaud.",
+          "para": 0,
+          "dur": 4.31
+        },
+        {
+          "file": "audio/scene01_05.mp3",
+          "text": "Then he closes with the idea the company will never escape, that for the internet, and for Amazon, it remains Day One.",
+          "para": 1,
+          "dur": 7.57
+        },
+        {
+          "file": "audio/scene01_06.mp3",
+          "text": "Every letter he writes for the next twenty-three years will arrive with this first one stapled behind it, a founding document re-ratified annually.",
+          "para": 1,
+          "dur": 8.83
+        },
+        {
+          "file": "audio/scene01_07.mp3",
+          "text": "The message of the attachment is the message: nothing important has changed.",
+          "para": 1,
+          "dur": 4.46
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "year": "1998",
+      "title": "Afraid of the Customer",
+      "act": 1,
+      "clips": [
+        {
+          "file": "audio/scene02_00.mp3",
+          "text": "A year in, the tone is not triumph but vigilance.",
+          "para": 0,
+          "dur": 2.99
+        },
+        {
+          "file": "audio/scene02_01.mp3",
+          "text": "Bezos reminds his people that online customers are loyal right up to the second somebody serves them better, so the company should wake up terrified, not of competitors, but of the people it serves.",
+          "para": 0,
+          "dur": 12.35
+        },
+        {
+          "file": "audio/scene02_02.mp3",
+          "text": "And because the company is doubling, the letter turns to hiring.",
+          "para": 1,
+          "dur": 3.56
+        },
+        {
+          "file": "audio/scene02_03.mp3",
+          "text": "He gives interviewers three questions that will outlive the decade.",
+          "para": 1,
+          "dur": 3.86
+        },
+        {
+          "file": "audio/scene02_04.mp3",
+          "text": "Will you admire this person?",
+          "para": 1,
+          "dur": 1.64
+        },
+        {
+          "file": "audio/scene02_05.mp3",
+          "text": "Will they raise the average of the team they join?",
+          "para": 1,
+          "dur": 2.5
+        },
+        {
+          "file": "audio/scene02_06.mp3",
+          "text": "And on what dimension might they be a superstar?",
+          "para": 1,
+          "dur": 2.92
+        },
+        {
+          "file": "audio/scene02_07.mp3",
+          "text": "The bar, he insists, must rise with every hire.",
+          "para": 1,
+          "dur": 3.11
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "year": "1999",
+      "title": "Building While the Band Plays",
+      "act": 1,
+      "clips": [
+        {
+          "file": "audio/scene03_00.mp3",
+          "text": "It is the top of the bubble, and the letter reads like a construction report.",
+          "para": 0,
+          "dur": 4.31
+        },
+        {
+          "file": "audio/scene03_01.mp3",
+          "text": "Distribution centers, technology, categories beyond books.",
+          "para": 0,
+          "dur": 3.95
+        },
+        {
+          "file": "audio/scene03_02.mp3",
+          "text": "Amazon is pouring money into capacity for a company ten times its size, and posting the losses to prove it.",
+          "para": 0,
+          "dur": 6.91
+        },
+        {
+          "file": "audio/scene03_03.mp3",
+          "text": "To the market this looks like recklessness rewarded by a rising stock.",
+          "para": 1,
+          "dur": 4.31
+        },
+        {
+          "file": "audio/scene03_04.mp3",
+          "text": "To Bezos it is the same single bet, restated: the infrastructure of the largest store in history has to be built before it can be needed.",
+          "para": 1,
+          "dur": 8.87
+        },
+        {
+          "file": "audio/scene03_05.mp3",
+          "text": "Within a year, the noise will stop.",
+          "para": 1,
+          "dur": 2.15
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "year": "2000",
+      "title": "Ouch \u2014 The Weighing Machine",
+      "act": 1,
+      "clips": [
+        {
+          "file": "audio/scene04_00.mp3",
+          "text": "The 2000 letter opens with a single word of acknowledgment, a wince, in print, because the stock has collapsed and most of the dot-com generation is already gone.",
+          "para": 0,
+          "dur": 10.58
+        },
+        {
+          "file": "audio/scene04_01.mp3",
+          "text": "What follows is the calmest paragraph of the crash: borrowing from the investor Benjamin Graham, Bezos writes that in the short run the market is a voting machine, tallying popularity, but in the long run it is a weighing machine, measuring substance.",
+          "para": 0,
+          "dur": 15.87
+        },
+        {
+          "file": "audio/scene04_02.mp3",
+          "text": "Then he weighs the company for us.",
+          "para": 1,
+          "dur": 1.88
+        },
+        {
+          "file": "audio/scene04_03.mp3",
+          "text": "More customers than ever.",
+          "para": 1,
+          "dur": 1.56
+        },
+        {
+          "file": "audio/scene04_04.mp3",
+          "text": "More revenue per customer.",
+          "para": 1,
+          "dur": 1.71
+        },
+        {
+          "file": "audio/scene04_05.mp3",
+          "text": "Better efficiency, stronger service.",
+          "para": 1,
+          "dur": 2.37
+        },
+        {
+          "file": "audio/scene04_06.mp3",
+          "text": "By every measure except the one on the ticker, Amazon ended its worst year stronger than it began.",
+          "para": 1,
+          "dur": 5.89
+        },
+        {
+          "file": "audio/scene04_07.mp3",
+          "text": "The letter's quiet dare: check the scale again in five years.",
+          "para": 1,
+          "dur": 3.56
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "year": "2001",
+      "title": "The Price of Everything, Lowered",
+      "act": 2,
+      "clips": [
+        {
+          "file": "audio/scene05_00.mp3",
+          "text": "With the rubble still settling, the letter announces a strategy that sounds like surrender and is actually a weapon: cut prices, permanently.",
+          "para": 0,
+          "dur": 8.7
+        },
+        {
+          "file": "audio/scene05_01.mp3",
+          "text": "Amazon's costs are largely fixed, so every additional customer makes the whole machine cheaper to run.",
+          "para": 0,
+          "dur": 6.51
+        },
+        {
+          "file": "audio/scene05_02.mp3",
+          "text": "Bezos's move is to hand those savings straight back as lower prices, which attracts more customers, which lowers costs again.",
+          "para": 0,
+          "dur": 7.94
+        },
+        {
+          "file": "audio/scene05_03.mp3",
+          "text": "It is the flywheel, described before the diagram became famous.",
+          "para": 1,
+          "dur": 4.22
+        },
+        {
+          "file": "audio/scene05_04.mp3",
+          "text": "The letter frames it plainly: relentless efficiency isn't the goal, it's the fuel.",
+          "para": 1,
+          "dur": 4.95
+        },
+        {
+          "file": "audio/scene05_05.mp3",
+          "text": "The goal is a customer experience that competitors with normal cost structures simply cannot afford to copy.",
+          "para": 1,
+          "dur": 7.21
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "year": "2002",
+      "title": "The Tradeoff That Wasn't",
+      "act": 2,
+      "clips": [
+        {
+          "file": "audio/scene06_00.mp3",
+          "text": "Retail had one iron law: you can be cheap or you can be wonderful, never both.",
+          "para": 0,
+          "dur": 4.84
+        },
+        {
+          "file": "audio/scene06_01.mp3",
+          "text": "The 2002 letter takes aim at the law itself.",
+          "para": 0,
+          "dur": 3.16
+        },
+        {
+          "file": "audio/scene06_02.mp3",
+          "text": "Because Amazon's customer experience is built from software rather than storefronts and staff, its costs don't rise with its quality, so it can pursue the lowest price and the best experience at once.",
+          "para": 0,
+          "dur": 12.78
+        },
+        {
+          "file": "audio/scene06_03.mp3",
+          "text": "And there is a second heresy tucked inside: word of mouth is replacing advertising.",
+          "para": 1,
+          "dur": 5.33
+        },
+        {
+          "file": "audio/scene06_04.mp3",
+          "text": "Put the marketing budget into free shipping and lower prices, and the customers will do the announcing.",
+          "para": 1,
+          "dur": 5.82
+        },
+        {
+          "file": "audio/scene06_05.mp3",
+          "text": "In a company that measures everything, the loudest channel turned out to be the one it didn't pay for.",
+          "para": 1,
+          "dur": 5.48
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "year": "2003",
+      "title": "Owners, Not Tenants",
+      "act": 2,
+      "clips": [
+        {
+          "file": "audio/scene07_00.mp3",
+          "text": "This letter asks what long-term thinking actually feels like in a decision.",
+          "para": 0,
+          "dur": 4.48
+        },
+        {
+          "file": "audio/scene07_01.mp3",
+          "text": "Its answer: ownership.",
+          "para": 0,
+          "dur": 1.66
+        },
+        {
+          "file": "audio/scene07_02.mp3",
+          "text": "Tenants economize on someone else's future; owners plant trees they may never sit under.",
+          "para": 0,
+          "dur": 5.63
+        },
+        {
+          "file": "audio/scene07_03.mp3",
+          "text": "Amazon, Bezos writes, intends to make decisions like an owner, accepting costs today that only make sense if you plan to still be here in a decade.",
+          "para": 0,
+          "dur": 9.92
+        },
+        {
+          "file": "audio/scene07_04.mp3",
+          "text": "The worked example is advertising.",
+          "para": 1,
+          "dur": 2.2
+        },
+        {
+          "file": "audio/scene07_05.mp3",
+          "text": "Television spots produce a measurable, respectable, short-lived bump, so Amazon walked away from them, and moved the money into free shipping and lower prices: improvements that are invisible in a quarter and unbeatable in a decade.",
+          "para": 1,
+          "dur": 14.81
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "year": "2004",
+      "title": "The Machine That Grew Earnings and Destroyed Value",
+      "act": 2,
+      "clips": [
+        {
+          "file": "audio/scene08_00.mp3",
+          "text": "The most technical letter of the twenty-four, and Bezos writes it like a puzzle.",
+          "para": 0,
+          "dur": 4.39
+        },
+        {
+          "file": "audio/scene08_01.mp3",
+          "text": "He invents a simple transport business whose reported earnings grow beautifully year after year, while the business itself devours ever more cash to keep growing, making its owners poorer with every profitable-looking quarter.",
+          "para": 0,
+          "dur": 13.7
+        },
+        {
+          "file": "audio/scene08_02.mp3",
+          "text": "The trap is the metric.",
+          "para": 1,
+          "dur": 1.51
+        },
+        {
+          "file": "audio/scene08_03.mp3",
+          "text": "Earnings can be grown while value is destroyed; free cash flow cannot lie the same way.",
+          "para": 1,
+          "dur": 5.59
+        },
+        {
+          "file": "audio/scene08_04.mp3",
+          "text": "So Amazon, he explains, is run on cash flow per share, the money actually left over, per slice of ownership, after the machine is fed.",
+          "para": 1,
+          "dur": 8.77
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "year": "2005",
+      "title": "Where the Spreadsheet Ends",
+      "act": 2,
+      "clips": [
+        {
+          "file": "audio/scene09_00.mp3",
+          "text": "Amazon is famously ruled by data, and this letter is the confession that data has borders.",
+          "para": 0,
+          "dur": 5.95
+        },
+        {
+          "file": "audio/scene09_01.mp3",
+          "text": "Many decisions surrender to math, and the math is done gladly.",
+          "para": 0,
+          "dur": 3.73
+        },
+        {
+          "file": "audio/scene09_02.mp3",
+          "text": "But the most important decisions arrive with no clean equation attached.",
+          "para": 0,
+          "dur": 4.44
+        },
+        {
+          "file": "audio/scene09_03.mp3",
+          "text": "Lowering prices, the models said, would hurt, this year.",
+          "para": 1,
+          "dur": 3.03
+        },
+        {
+          "file": "audio/scene09_04.mp3",
+          "text": "Judgment said the models could not see the loop: cheaper prices, more customers, greater scale, lower costs, cheaper prices again.",
+          "para": 1,
+          "dur": 8.13
+        },
+        {
+          "file": "audio/scene09_05.mp3",
+          "text": "Amazon sided with judgment, informed by numbers but not imprisoned by them.",
+          "para": 1,
+          "dur": 5.14
+        },
+        {
+          "file": "audio/scene09_06.mp3",
+          "text": "A company must know which kind of decision it is facing, and have the nerve to make the second kind.",
+          "para": 1,
+          "dur": 5.72
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "year": "2006",
+      "title": "Seedlings",
+      "act": 2,
+      "clips": [
+        {
+          "file": "audio/scene10_00.mp3",
+          "text": "How does a large company grow new businesses without smothering them?",
+          "para": 0,
+          "dur": 3.9
+        },
+        {
+          "file": "audio/scene10_01.mp3",
+          "text": "The 2006 letter gives the criteria: a new bet must be capable of becoming genuinely large, must earn strong returns, and must serve customers currently underserved, and then it must be tended by leaders with the patience to let a seed take years to look like anything at all.",
+          "para": 0,
+          "dur": 18.24
+        },
+        {
+          "file": "audio/scene10_02.mp3",
+          "text": "The letter names two seedlings almost in passing: a service that lets anyone rent computing power, and one that lets any merchant borrow Amazon's warehouses.",
+          "para": 1,
+          "dur": 10.45
+        },
+        {
+          "file": "audio/scene10_03.mp3",
+          "text": "Amazon Web Services and Fulfillment by Amazon, a future trillion dollars of consequence, mentioned with the calm of a gardener describing sprouts.",
+          "para": 1,
+          "dur": 9.71
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "year": "2007",
+      "title": "The Book, Rebuilt",
+      "act": 2,
+      "clips": [
+        {
+          "file": "audio/scene11_00.mp3",
+          "text": "After three secret years of work, the bookseller rebuilds the book.",
+          "para": 0,
+          "dur": 3.9
+        },
+        {
+          "file": "audio/scene11_01.mp3",
+          "text": "The Kindle letter is the letters' clearest statement of how Amazon invents: start from what the customer already loves, in this case the way a great book disappears in your hands, protect that at all costs, and then add only what the physical object never could.",
+          "para": 0,
+          "dur": 16.06
+        },
+        {
+          "file": "audio/scene11_02.mp3",
+          "text": "Any book in existence, delivered in under a minute, anywhere.",
+          "para": 0,
+          "dur": 3.56
+        },
+        {
+          "file": "audio/scene11_03.mp3",
+          "text": "Bezos describes the people who build this way as missionaries rather than mercenaries, teams in it for the mission, whose products are better because of it, and who, he notes with some satisfaction, tend to end up making more money anyway.",
+          "para": 1,
+          "dur": 14.61
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "year": "2008",
+      "title": "Working Backwards",
+      "act": 2,
+      "clips": [
+        {
+          "file": "audio/scene12_00.mp3",
+          "text": "Written into the teeth of the financial crisis, this letter refuses to change the subject.",
+          "para": 0,
+          "dur": 5.67
+        },
+        {
+          "file": "audio/scene12_01.mp3",
+          "text": "There are two ways to decide what to build.",
+          "para": 0,
+          "dur": 2.24
+        },
+        {
+          "file": "audio/scene12_02.mp3",
+          "text": "Most companies look at their skills and ask what else those skills could make, sensible, profitable, and eventually fatal, because your skills expire with the world that valued them.",
+          "para": 0,
+          "dur": 11.07
+        },
+        {
+          "file": "audio/scene12_03.mp3",
+          "text": "Amazon works backwards instead: begin with a customer need, then acquire whatever muscles are required to meet it, however uncomfortable and however new.",
+          "para": 1,
+          "dur": 9.9
+        },
+        {
+          "file": "audio/scene12_04.mp3",
+          "text": "The Kindle demanded hardware; the company had never built hardware; the company learned.",
+          "para": 1,
+          "dur": 5.33
+        },
+        {
+          "file": "audio/scene12_05.mp3",
+          "text": "In a downturn, customer needs sharpen, which makes it the best time to be needed.",
+          "para": 1,
+          "dur": 4.71
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "year": "2009",
+      "title": "Four Hundred and Fifty-Two Goals",
+      "act": 2,
+      "clips": [
+        {
+          "file": "audio/scene13_00.mp3",
+          "text": "This letter opens the machinery.",
+          "para": 0,
+          "dur": 2.05
+        },
+        {
+          "file": "audio/scene13_01.mp3",
+          "text": "Each year Amazon sets hundreds of concrete goals, four hundred and fifty-two of them for the year described, and the anatomy of the list is the lesson.",
+          "para": 0,
+          "dur": 9.09
+        },
+        {
+          "file": "audio/scene13_02.mp3",
+          "text": "The overwhelming majority concern customer experience.",
+          "para": 0,
+          "dur": 3.61
+        },
+        {
+          "file": "audio/scene13_03.mp3",
+          "text": "Net income appears a handful of times.",
+          "para": 0,
+          "dur": 2.39
+        },
+        {
+          "file": "audio/scene13_04.mp3",
+          "text": "The stock price appears exactly never.",
+          "para": 0,
+          "dur": 2.33
+        },
+        {
+          "file": "audio/scene13_05.mp3",
+          "text": "The philosophy is inputs over outputs.",
+          "para": 1,
+          "dur": 2.47
+        },
+        {
+          "file": "audio/scene13_06.mp3",
+          "text": "You cannot will a share price into rising; you can control price, selection, speed, and defects, and if those inputs are right, the outputs arrive on their own schedule.",
+          "para": 1,
+          "dur": 10.75
+        },
+        {
+          "file": "audio/scene13_07.mp3",
+          "text": "This, it says, is what long-term actually looks like on a Tuesday.",
+          "para": 1,
+          "dur": 3.99
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "year": "2010",
+      "title": "A Love Letter in a Foreign Language",
+      "act": 3,
+      "clips": [
+        {
+          "file": "audio/scene14_00.mp3",
+          "text": "The 2010 letter startled its readers by being partly unreadable, a shareholder letter that talks about machine learning techniques and distributed systems the way other chief executives talk about synergies.",
+          "para": 0,
+          "dur": 13.61
+        },
+        {
+          "file": "audio/scene14_01.mp3",
+          "text": "The jargon is the point.",
+          "para": 0,
+          "dur": 1.58
+        },
+        {
+          "file": "audio/scene14_02.mp3",
+          "text": "Bezos is telling Wall Street that technology at Amazon is not a department down the hall; it is dissolved into everything, the way electricity is dissolved into a city.",
+          "para": 0,
+          "dur": 11.18
+        },
+        {
+          "file": "audio/scene14_03.mp3",
+          "text": "Invention, the letter argues, has become the company's default motion, and the exotic computer science is simply what serving a customer well now requires.",
+          "para": 1,
+          "dur": 10.2
+        },
+        {
+          "file": "audio/scene14_04.mp3",
+          "text": "The bookstore has finished becoming what it always secretly was.",
+          "para": 1,
+          "dur": 3.37
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "year": "2011",
+      "title": "A Thousand Gatekeepers, Retired",
+      "act": 3,
+      "clips": [
+        {
+          "file": "audio/scene15_00.mp3",
+          "text": "This letter is about a particular kind of invention: the kind that lets other people invent.",
+          "para": 0,
+          "dur": 5.42
+        },
+        {
+          "file": "audio/scene15_01.mp3",
+          "text": "Kindle Direct Publishing, Amazon Web Services, Fulfillment by Amazon.",
+          "para": 0,
+          "dur": 5.03
+        },
+        {
+          "file": "audio/scene15_02.mp3",
+          "text": "Bezos calls them self-service platforms, and celebrates the same property in each: there is no gatekeeper.",
+          "para": 0,
+          "dur": 6.76
+        },
+        {
+          "file": "audio/scene15_03.mp3",
+          "text": "No editor to reject the manuscript, no procurement officer to deny the servers, no buyer to refuse shelf space.",
+          "para": 0,
+          "dur": 7.59
+        },
+        {
+          "file": "audio/scene15_04.mp3",
+          "text": "When nobody can say no, he writes, a thousand improbable experiments get run, and improbable experiments are precisely where the future comes from.",
+          "para": 1,
+          "dur": 9.43
+        },
+        {
+          "file": "audio/scene15_05.mp3",
+          "text": "Amazon's role recedes from merchant to landlord of possibility.",
+          "para": 1,
+          "dur": 4.48
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "year": "2012",
+      "title": "The Refund Nobody Asked For",
+      "act": 3,
+      "clips": [
+        {
+          "file": "audio/scene16_00.mp3",
+          "text": "The centerpiece of the 2012 letter is a small automated act of conscience.",
+          "para": 0,
+          "dur": 5.12
+        },
+        {
+          "file": "audio/scene16_01.mp3",
+          "text": "Amazon's systems noticed that a customer's movie rental had played back badly, and refunded the money, unprompted, with an apology.",
+          "para": 0,
+          "dur": 8.49
+        },
+        {
+          "file": "audio/scene16_02.mp3",
+          "text": "No complaint had been filed.",
+          "para": 0,
+          "dur": 1.71
+        },
+        {
+          "file": "audio/scene16_03.mp3",
+          "text": "No one was watching.",
+          "para": 0,
+          "dur": 1.49
+        },
+        {
+          "file": "audio/scene16_04.mp3",
+          "text": "That, Bezos argues, is the whole strategy in miniature: improvements driven from inside, by standards, rather than from outside, by pressure.",
+          "para": 1,
+          "dur": 9.45
+        },
+        {
+          "file": "audio/scene16_05.mp3",
+          "text": "Trust compounds like capital, and it is deposited in exactly these moments, when a company does the right thing toward a customer who would never have known the difference.",
+          "para": 1,
+          "dur": 9.83
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "year": "2013",
+      "title": "No Single Genius",
+      "act": 3,
+      "clips": [
+        {
+          "file": "audio/scene17_00.mp3",
+          "text": "The 2013 letter is structured as a tour, project after project after project, from one-hour help buttons to fresh groceries to a torrent of cloud releases, and its argument is hiding in the sheer length of the list.",
+          "para": 0,
+          "dur": 14.7
+        },
+        {
+          "file": "audio/scene17_01.mp3",
+          "text": "No headquarters department could have produced it.",
+          "para": 0,
+          "dur": 2.62
+        },
+        {
+          "file": "audio/scene17_02.mp3",
+          "text": "Invention at Amazon, Bezos explains, is decentralized on purpose: many small teams, each empowered to build, fail, and build again without asking the center for permission.",
+          "para": 1,
+          "dur": 11.97
+        },
+        {
+          "file": "audio/scene17_03.mp3",
+          "text": "The company's job is not to have the ideas but to be the kind of place where thousands of people are allowed to have them.",
+          "para": 1,
+          "dur": 7.17
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "year": "2014",
+      "title": "Three Dreams You Can Audit",
+      "act": 3,
+      "clips": [
+        {
+          "file": "audio/scene18_00.mp3",
+          "text": "After years of letters about how Amazon thinks, this one pauses to say what Amazon is.",
+          "para": 0,
+          "dur": 5.59
+        },
+        {
+          "file": "audio/scene18_01.mp3",
+          "text": "Three businesses now qualify as what Bezos calls dreamy: customers love them, they can grow to enormous size, they earn strong returns on capital, and they can endure for decades.",
+          "para": 0,
+          "dur": 11.95
+        },
+        {
+          "file": "audio/scene18_02.mp3",
+          "text": "Marketplace.",
+          "para": 0,
+          "dur": 1.05
+        },
+        {
+          "file": "audio/scene18_03.mp3",
+          "text": "Prime.",
+          "para": 0,
+          "dur": 0.81
+        },
+        {
+          "file": "audio/scene18_04.mp3",
+          "text": "Amazon Web Services.",
+          "para": 0,
+          "dur": 1.71
+        },
+        {
+          "file": "audio/scene18_05.mp3",
+          "text": "The letter's quiet astonishment is that a company gets perhaps one of these in a lifetime, and Amazon has grown three.",
+          "para": 1,
+          "dur": 7.25
+        },
+        {
+          "file": "audio/scene18_06.mp3",
+          "text": "When you find such a business, he writes, don't just swipe right: marry it.",
+          "para": 1,
+          "dur": 3.97
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "year": "2015",
+      "title": "Two-Way Doors",
+      "act": 3,
+      "clips": [
+        {
+          "file": "audio/scene19_00.mp3",
+          "text": "Failure and invention, this letter begins, are inseparable twins, you cannot order one without the other arriving.",
+          "para": 0,
+          "dur": 7.15
+        },
+        {
+          "file": "audio/scene19_01.mp3",
+          "text": "A company that punishes every failure has quietly outlawed invention, and will drift into only the safe, the incremental, and eventually the irrelevant.",
+          "para": 0,
+          "dur": 9.75
+        },
+        {
+          "file": "audio/scene19_02.mp3",
+          "text": "Then comes the letters' most borrowed idea.",
+          "para": 1,
+          "dur": 2.35
+        },
+        {
+          "file": "audio/scene19_03.mp3",
+          "text": "Some decisions are one-way doors: irreversible, worthy of slow, deliberate care.",
+          "para": 1,
+          "dur": 5.27
+        },
+        {
+          "file": "audio/scene19_04.mp3",
+          "text": "But most are two-way doors, walk through, and if you dislike the room, walk back.",
+          "para": 1,
+          "dur": 4.54
+        },
+        {
+          "file": "audio/scene19_05.mp3",
+          "text": "The great disease of large organizations is applying one-way-door caution to two-way-door choices, until deciding anything takes a committee and a quarter.",
+          "para": 1,
+          "dur": 10.01
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "year": "2016",
+      "title": "What Day Two Looks Like",
+      "act": 4,
+      "clips": [
+        {
+          "file": "audio/scene20_00.mp3",
+          "text": "Someone at an all-hands finally asked the question under twenty years of letters: what does Day Two look like?",
+          "para": 0,
+          "dur": 6.74
+        },
+        {
+          "file": "audio/scene20_01.mp3",
+          "text": "Bezos's answer became the most quoted letter of them all.",
+          "para": 0,
+          "dur": 3.35
+        },
+        {
+          "file": "audio/scene20_02.mp3",
+          "text": "Day Two, he warns, is standstill, and standstill is followed by irrelevance, then a long, comfortable, excruciating decline.",
+          "para": 0,
+          "dur": 8.3
+        },
+        {
+          "file": "audio/scene20_03.mp3",
+          "text": "Established companies can spend decades dying politely.",
+          "para": 0,
+          "dur": 3.46
+        },
+        {
+          "file": "audio/scene20_04.mp3",
+          "text": "The letter is his field guide to staying in Day One.",
+          "para": 1,
+          "dur": 3.01
+        },
+        {
+          "file": "audio/scene20_05.mp3",
+          "text": "Obsess over customers, who are always divinely discontent even when they say they're happy.",
+          "para": 1,
+          "dur": 5.85
+        },
+        {
+          "file": "audio/scene20_06.mp3",
+          "text": "Beware of proxies, the moment a company manages the process instead of the outcome, the process wins and the customer loses.",
+          "para": 1,
+          "dur": 8.09
+        },
+        {
+          "file": "audio/scene20_07.mp3",
+          "text": "Embrace external trends fast; he names machine learning as the one reshaping everything.",
+          "para": 1,
+          "dur": 5.38
+        },
+        {
+          "file": "audio/scene20_08.mp3",
+          "text": "And decide at high velocity, including his hardest instruction: when you disagree and cannot convince, commit anyway, wholeheartedly.",
+          "para": 1,
+          "dur": 8.87
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "year": "2017",
+      "title": "The Handstand and the Memo",
+      "act": 4,
+      "clips": [
+        {
+          "file": "audio/scene21_00.mp3",
+          "text": "The 2017 letter is about high standards, and its most disarming claim is that they are teachable, but domain by domain.",
+          "para": 0,
+          "dur": 8.41
+        },
+        {
+          "file": "audio/scene21_01.mp3",
+          "text": "Excellence in one craft does not transfer automatically to another.",
+          "para": 0,
+          "dur": 4.1
+        },
+        {
+          "file": "audio/scene21_02.mp3",
+          "text": "To hold a high standard anywhere, you need two things: the ability to recognize what great actually looks like, and an honest estimate of the work required to get there.",
+          "para": 0,
+          "dur": 10.13
+        },
+        {
+          "file": "audio/scene21_03.mp3",
+          "text": "Most failures are failures of the second kind, a beginner believes a perfect handstand takes two weeks, when it takes six months of daily falling.",
+          "para": 0,
+          "dur": 8.66
+        },
+        {
+          "file": "audio/scene21_04.mp3",
+          "text": "His exhibit is Amazon's strangest ritual: PowerPoint is banned, and meetings open in silence while everyone reads a six-page narrative memo.",
+          "para": 1,
+          "dur": 9.75
+        },
+        {
+          "file": "audio/scene21_05.mp3",
+          "text": "A great memo cannot be faked the way slides can; it takes days, and the discipline of writing it is the discipline of thinking.",
+          "para": 1,
+          "dur": 7.62
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "year": "2018",
+      "title": "In Praise of Wandering",
+      "act": 4,
+      "clips": [
+        {
+          "file": "audio/scene22_00.mp3",
+          "text": "Efficiency has a rival, and this letter defends it: wandering.",
+          "para": 0,
+          "dur": 3.75
+        },
+        {
+          "file": "audio/scene22_01.mp3",
+          "text": "Guided by hunch and curiosity rather than plan, wandering is gloriously inefficient, and it is the only known route to discoveries no customer could have requested.",
+          "para": 0,
+          "dur": 10.73
+        },
+        {
+          "file": "audio/scene22_02.mp3",
+          "text": "Nobody asked for a cylinder that talks; wandering built Echo anyway.",
+          "para": 0,
+          "dur": 4.35
+        },
+        {
+          "file": "audio/scene22_03.mp3",
+          "text": "The letter also concedes the price with unusual cheer.",
+          "para": 1,
+          "dur": 3.41
+        },
+        {
+          "file": "audio/scene22_04.mp3",
+          "text": "As the company grows, its failures must grow too, a startup's failed bet costs thousands, Amazon's cost nearly a billion on the Fire Phone, and a company afraid of billion-dollar failures has stopped inventing at its own scale.",
+          "para": 1,
+          "dur": 14.78
+        },
+        {
+          "file": "audio/scene22_05.mp3",
+          "text": "And he marvels that independent sellers on Amazon's own marketplace were now outselling Amazon itself, and declares it a victory.",
+          "para": 1,
+          "dur": 8.45
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "year": "2019",
+      "title": "The Year the Letter Stopped Being About Amazon",
+      "act": 4,
+      "clips": [
+        {
+          "file": "audio/scene23_00.mp3",
+          "text": "Written in the first weeks of the pandemic, this letter abandons philosophy entirely.",
+          "para": 0,
+          "dur": 5.14
+        },
+        {
+          "file": "audio/scene23_01.mp3",
+          "text": "There are no doors, no flywheels, no twins.",
+          "para": 0,
+          "dur": 2.86
+        },
+        {
+          "file": "audio/scene23_02.mp3",
+          "text": "There is logistics: masks sourced, temperatures checked, procedures rewritten across hundreds of buildings, a hundred and seventy-five thousand people hired in a matter of weeks while much of the world's commerce ran through the company's veins.",
+          "para": 0,
+          "dur": 15.0
+        },
+        {
+          "file": "audio/scene23_03.mp3",
+          "text": "And there is a line unlike any in twenty-three years of letters: he tells shareholders, in effect, to take a seat, because the company's full attention belongs, for now, to its employees and its customers.",
+          "para": 1,
+          "dur": 12.84
+        },
+        {
+          "file": "audio/scene23_04.mp3",
+          "text": "The most shareholder-obsessed genre in business writing pauses to say the shareholders can wait.",
+          "para": 1,
+          "dur": 5.67
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "year": "2020",
+      "title": "Farewell \u2014 The Universe Wants You Typical",
+      "act": 4,
+      "clips": [
+        {
+          "file": "audio/scene24_00.mp3",
+          "text": "The last letter is an accounting and a bequest.",
+          "para": 0,
+          "dur": 2.94
+        },
+        {
+          "file": "audio/scene24_01.mp3",
+          "text": "The accounting tallies value created not just for shareholders but for everyone the machine touches, employees, sellers, customers, the places it operates, and pairs it with an admission that the tally is incomplete: he commits the company to a new goal, to become Earth's best employer and safest place to work.",
+          "para": 0,
+          "dur": 20.1
+        },
+        {
+          "file": "audio/scene24_02.mp3",
+          "text": "The obsession that began with customers turns, at the end, toward the people inside.",
+          "para": 0,
+          "dur": 5.12
+        },
+        {
+          "file": "audio/scene24_03.mp3",
+          "text": "The bequest is a warning drawn from biology: everything in the universe works tirelessly to make you ordinary.",
+          "para": 1,
+          "dur": 7.47
+        },
+        {
+          "file": "audio/scene24_04.mp3",
+          "text": "Staying distinctive is not free; it costs continuous effort, forever, and it is worth every unit of that price.",
+          "para": 1,
+          "dur": 7.06
+        },
+        {
+          "file": "audio/scene24_05.mp3",
+          "text": "Be kind, be original, and never let them average you out.",
+          "para": 1,
+          "dur": 3.5
+        },
+        {
+          "file": "audio/scene24_06.mp3",
+          "text": "Then he signs it the way he signed the first one, twenty-four years before: with the insistence that it is still Day One.",
+          "para": 1,
+          "dur": 6.91
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "year": "CODA",
+      "title": "Epilogue \u2014 One Letter",
+      "act": 4,
+      "clips": [
+        {
+          "file": "audio/scene25_00.mp3",
+          "text": "Read in a stack, the twenty-four letters collapse into one.",
+          "para": 0,
+          "dur": 3.39
+        },
+        {
+          "file": "audio/scene25_01.mp3",
+          "text": "Take the long view, and accept being misunderstood while you hold it.",
+          "para": 0,
+          "dur": 3.84
+        },
+        {
+          "file": "audio/scene25_02.mp3",
+          "text": "Serve the customer, not the competitor, and never trust the proxy over the person.",
+          "para": 0,
+          "dur": 4.78
+        },
+        {
+          "file": "audio/scene25_03.mp3",
+          "text": "Judge the business by the cash it truly makes, not the earnings it reports.",
+          "para": 0,
+          "dur": 4.46
+        },
+        {
+          "file": "audio/scene25_04.mp3",
+          "text": "Invent constantly, which means failing constantly, at ever larger scale.",
+          "para": 0,
+          "dur": 4.71
+        },
+        {
+          "file": "audio/scene25_05.mp3",
+          "text": "And treat every morning as the first morning, because the alternative has a name, and the name is decline.",
+          "para": 0,
+          "dur": 6.42
+        },
+        {
+          "file": "audio/scene25_06.mp3",
+          "text": "The garage is a museum piece now.",
+          "para": 1,
+          "dur": 2.22
+        },
+        {
+          "file": "audio/scene25_07.mp3",
+          "text": "The door-desk became a company that touches half the planet before breakfast.",
+          "para": 1,
+          "dur": 4.25
+        },
+        {
+          "file": "audio/scene25_08.mp3",
+          "text": "But the letters' real subject was never Amazon.",
+          "para": 1,
+          "dur": 2.99
+        },
+        {
+          "file": "audio/scene25_09.mp3",
+          "text": "It was the argument that time is a technology, that almost anyone can win almost anything, if they are simply willing to be patient in public.",
+          "para": 1,
+          "dur": 8.68
+        },
+        {
+          "file": "audio/scene25_10.mp3",
+          "text": "Somewhere tonight, someone is writing a plan that nobody believes.",
+          "para": 1,
+          "dur": 3.73
+        },
+        {
+          "file": "audio/scene25_11.mp3",
+          "text": "It is Day One there, too.",
+          "para": 1,
+          "dur": 1.62
+        }
+      ]
+    }
+  ],
+  "total_sec": 1038.8
+}

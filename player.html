@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day One — A Narrated Audiovisual Book</title>
+<style>
+  :root {
+    --paper:#FBF8F2; --ink:#211C15; --ink-soft:#75695A; --accent:#B35A00;
+    --accent-soft:#D9873B; --rule:#E6DDCE; --cue-bg:#F3EDE1; --hl:#F6E4C8; --panel:#FFFDF9;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --paper:#16120E; --ink:#EDE5D8; --ink-soft:#9A8E7E; --accent:#FF9D2E;
+      --accent-soft:#C97F2F; --rule:#2E2820; --cue-bg:#1F1A14; --hl:#3A2C15; --panel:#1C1710; }
+  }
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; background:var(--paper); }
+  body{ color:var(--ink); font-family:Georgia,'Times New Roman',serif; line-height:1.6;
+    min-height:100vh; display:flex; flex-direction:column; }
+  .mono{ font-family:ui-monospace,Consolas,'Cascadia Mono',Menlo,monospace; }
+  .topbar{ display:flex; align-items:center; justify-content:space-between; gap:1rem;
+    padding:.9rem 1.5rem; border-bottom:1px solid var(--rule); position:sticky; top:0; z-index:5;
+    background:color-mix(in srgb,var(--paper) 92%,transparent); backdrop-filter:blur(8px); }
+  .brand{ display:flex; align-items:baseline; gap:.7rem; }
+  .brand h1{ font-size:1.35rem; margin:0; font-weight:400; letter-spacing:-.01em; }
+  .brand h1 em{ font-style:italic; color:var(--accent); }
+  .brand .tag{ font-family:ui-monospace,Consolas,Menlo,monospace; font-size:.62rem;
+    letter-spacing:.16em; text-transform:uppercase; color:var(--ink-soft); }
+  .actchip{ font-family:ui-monospace,Consolas,Menlo,monospace; font-size:.66rem;
+    letter-spacing:.14em; text-transform:uppercase; color:var(--accent); border:1px solid var(--rule);
+    border-radius:999px; padding:.3rem .75rem; white-space:nowrap; }
+  .stage{ flex:1; max-width:44rem; width:100%; margin:0 auto; padding:2.5rem 1.5rem 9rem; }
+  .scene-year{ font-family:ui-monospace,Consolas,Menlo,monospace; font-size:1rem; font-weight:700;
+    color:var(--accent); font-variant-numeric:tabular-nums; }
+  .scene-title{ font-size:clamp(1.7rem,5vw,2.5rem); line-height:1.08; font-weight:400;
+    margin:.35rem 0 0; letter-spacing:-.015em; text-wrap:balance; }
+  .cues{ display:grid; gap:.5rem; margin:1.4rem 0 1.8rem; }
+  .cue{ font-family:ui-monospace,Consolas,Menlo,monospace; font-size:.76rem; line-height:1.55;
+    color:var(--ink-soft); background:var(--cue-bg); padding:.55rem .8rem; border-radius:3px; }
+  .cue b{ text-transform:uppercase; letter-spacing:.13em; font-weight:400; color:var(--accent-soft);
+    margin-right:.55rem; }
+  .narration{ font-size:1.16rem; line-height:1.75; }
+  .narration .sent{ transition:background-color .35s ease,color .35s ease; border-radius:3px;
+    padding:.02em 0; color:var(--ink-soft); cursor:pointer; }
+  .narration .sent.spoken{ color:var(--ink); }
+  .narration .sent.active{ background:var(--hl); color:var(--ink); box-shadow:0 0 0 4px var(--hl); }
+  .narration.idle .sent{ color:var(--ink); }
+  .narration p{ margin:0 0 1.15rem; }
+  .timeline{ display:flex; flex-wrap:wrap; gap:5px; margin:2.5rem 0 0; padding-top:1.6rem;
+    border-top:1px solid var(--rule); }
+  .dot{ width:22px; height:5px; border-radius:999px; border:none; background:var(--rule);
+    cursor:pointer; padding:0; transition:background-color .25s ease,transform .15s ease; }
+  .dot:hover{ transform:scaleY(1.6); }
+  .dot.done{ background:var(--accent-soft); }
+  .dot.current{ background:var(--accent); transform:scaleY(1.8); }
+  .timeline-label{ font-family:ui-monospace,Consolas,Menlo,monospace; font-size:.66rem;
+    letter-spacing:.12em; text-transform:uppercase; color:var(--ink-soft); margin-top:.9rem; }
+  .transport{ position:fixed; bottom:0; left:0; right:0; z-index:6;
+    background:color-mix(in srgb,var(--panel) 94%,transparent); backdrop-filter:blur(12px);
+    border-top:1px solid var(--rule); padding:.85rem 1.5rem calc(.85rem + env(safe-area-inset-bottom)); }
+  .transport-inner{ max-width:44rem; margin:0 auto; display:flex; align-items:center; gap:.7rem; }
+  button.ctl{ font-family:inherit; cursor:pointer; background:transparent; color:var(--ink);
+    border:1px solid var(--rule); border-radius:999px; width:42px; height:42px; display:grid;
+    place-items:center; transition:border-color .2s,background-color .2s,transform .1s; flex-shrink:0; }
+  button.ctl:hover{ border-color:var(--accent-soft); }
+  button.ctl:active{ transform:scale(.94); }
+  button.ctl:focus-visible{ outline:2px solid var(--accent); outline-offset:2px; }
+  button.ctl svg{ width:18px; height:18px; fill:currentColor; }
+  button.play{ width:54px; height:54px; background:var(--accent); border-color:var(--accent); color:#16120E; }
+  button.play svg{ width:22px; height:22px; }
+  button.play:hover{ background:var(--accent-soft); border-color:var(--accent-soft); }
+  .readout{ flex:1; min-width:0; }
+  .readout .r-title{ font-size:.9rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .readout .r-sub{ font-family:ui-monospace,Consolas,Menlo,monospace; font-size:.66rem;
+    letter-spacing:.06em; color:var(--ink-soft); text-transform:uppercase; margin-top:1px; }
+  .toggles{ display:flex; gap:.4rem; align-items:center; flex-shrink:0; }
+  button.mini{ font-family:ui-monospace,Consolas,Menlo,monospace; font-size:.64rem;
+    letter-spacing:.08em; text-transform:uppercase; cursor:pointer; background:transparent;
+    color:var(--ink-soft); border:1px solid var(--rule); border-radius:999px; padding:.42rem .6rem;
+    transition:all .2s; display:inline-flex; align-items:center; gap:.3rem; }
+  button.mini:hover{ border-color:var(--accent-soft); color:var(--ink); }
+  button.mini[aria-pressed="true"]{ color:var(--accent); border-color:var(--accent-soft); }
+  button.mini svg{ width:13px; height:13px; fill:currentColor; }
+  .settings{ max-width:44rem; margin:.55rem auto 0; display:flex; gap:1.1rem; align-items:center;
+    flex-wrap:wrap; font-size:.72rem; color:var(--ink-soft); }
+  .settings label{ display:inline-flex; align-items:center; gap:.45rem; }
+  input[type=range]{ accent-color:var(--accent); width:6rem; }
+  .hint{ text-align:center; font-size:.72rem; color:var(--ink-soft); font-style:italic;
+    margin:1.5rem auto 2rem; max-width:44rem; }
+  .banner{ max-width:44rem; margin:1rem auto 0; padding:.7rem 1rem; border:1px solid var(--rule);
+    border-radius:6px; background:var(--cue-bg); font-size:.85rem; color:var(--ink-soft); }
+  .sr-only{ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
+    clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+  @media (max-width:560px){ .actchip{ display:none; } .r-sub{ display:none; } }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="brand"><h1>Day <em>One</em></h1><span class="tag">Narrated · Kokoro voice</span></div>
+  <div class="actchip" id="actchip">Act I — The Bet</div>
+</div>
+<main class="stage">
+  <h2 class="sr-only">Interactive narrated player using locally rendered Kokoro audio.</h2>
+  <div class="scene-head">
+    <span class="scene-year" id="year">OPEN</span>
+    <h2 class="scene-title" id="title">A Door Becomes a Desk</h2>
+  </div>
+  <div class="cues" id="cues"></div>
+  <div id="banner" class="banner" style="display:none"></div>
+  <div class="narration idle" id="narration"></div>
+  <div class="timeline" id="timeline"></div>
+  <div class="timeline-label" id="tl-label">Scene 1 of 26</div>
+</main>
+<div class="transport">
+  <div class="transport-inner">
+    <button class="ctl" id="prev" aria-label="Previous scene"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg></button>
+    <button class="ctl play" id="play" aria-label="Play"><svg id="play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
+    <button class="ctl" id="next" aria-label="Next scene"><svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg></button>
+    <div class="readout"><div class="r-title" id="r-title">A Door Becomes a Desk</div><div class="r-sub" id="r-sub">Cold open · paused</div></div>
+    <div class="toggles">
+      <button class="mini" id="music-toggle" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3z"/></svg>Score</button>
+      <button class="mini" id="auto-toggle" aria-pressed="true">Auto</button>
+    </div>
+  </div>
+  <div class="settings">
+    <label>Speed <input type="range" id="speed" min="0.7" max="1.5" step="0.05" value="1"> <span class="mono" id="speed-out">1.00×</span></label>
+    <label>Score volume <input type="range" id="mvol" min="0" max="1" step="0.05" value="0.6"></label>
+    <span class="mono" style="margin-left:auto" id="clock">01 / 26</span>
+  </div>
+</div>
+<p class="hint">Real narration rendered locally with Kokoro (open-source, Apache-2.0). Audio plays from the ./audio folder; the score is synthesized live in your browser. Press play, or space.</p>
+<script>
+(function(){
+  "use strict";
+  var $=function(id){return document.getElementById(id);};
+  var elYear=$("year"),elTitle=$("title"),elCues=$("cues"),elNarr=$("narration"),elActChip=$("actchip"),
+      elTimeline=$("timeline"),elTlLabel=$("tl-label"),elRTitle=$("r-title"),elRSub=$("r-sub"),
+      elPlay=$("play"),elPlayIcon=$("play-icon"),elPrev=$("prev"),elNext=$("next"),
+      elMusic=$("music-toggle"),elAuto=$("auto-toggle"),elClock=$("clock"),elMvol=$("mvol"),elBanner=$("banner"),
+      elSpeed=$("speed"),elSpeedOut=$("speed-out");
+  var PLAY="M8 5v14l11-7z",PAUSE="M6 5h4v14H6zm8 0h4v14h-4z";
+  var ACT_NAMES=["Prologue","Act I — The Bet","Act II — The Machine","Act III — The Invention Engine","Act IV — Day Two Never Comes"];
+  var CUES={}; // optional visual/sound cues by scene id, loaded from scenes.json if present
+
+  var state={scene:0,clip:0,playing:false,music:true,auto:true,manifest:null,mvol:0.6,speed:1.0};
+  var audioEl=new Audio();
+  audioEl.preload="auto";
+  audioEl.preservesPitch=true; audioEl.mozPreservesPitch=true; audioEl.webkitPreservesPitch=true;
+
+  function fmtSub(s){ return s.year==="OPEN"?"Cold open":s.year==="CODA"?"Epilogue":s.year; }
+
+  fetch("audio/manifest.json").then(function(r){
+    if(!r.ok) throw new Error("no manifest");
+    return r.json();
+  }).then(function(m){
+    state.manifest=m;
+    buildTimeline();
+    tryLoadCues();
+    renderScene(0);
+  }).catch(function(){
+    elBanner.style.display="block";
+    elBanner.innerHTML="Audio isn't rendered yet (or this file was opened directly with file://). Run <span class='mono'>python generate.py --voice af_heart</span>, then serve the folder with <span class='mono'>python -m http.server</span> and open <span class='mono'>http://localhost:8000/player.html</span>.";
+  });
+
+  function tryLoadCues(){
+    fetch("scenes.json").then(function(r){return r.ok?r.json():null;}).then(function(list){
+      if(!list) return;
+      list.forEach(function(s){ CUES[s.id]={}; });
+    }).catch(function(){});
+  }
+
+  var dots=[];
+  function buildTimeline(){
+    elTimeline.innerHTML="";
+    state.manifest.scenes.forEach(function(s,i){
+      var b=document.createElement("button"); b.className="dot";
+      b.setAttribute("aria-label","Scene "+(i+1)+": "+s.title);
+      b.addEventListener("click",function(){ gotoScene(i,false); });
+      elTimeline.appendChild(b);
+    });
+    dots=elTimeline.querySelectorAll(".dot");
+  }
+
+  function scene(){ return state.manifest.scenes[state.scene]; }
+
+  function renderScene(i){
+    state.scene=i; state.clip=0;
+    var s=scene();
+    elYear.textContent=s.year;
+    elTitle.textContent=s.title.replace(/^[^—]+—\s*/,"");
+    elActChip.textContent=ACT_NAMES[s.act];
+    elRTitle.textContent=elTitle.textContent;
+    elCues.innerHTML="";
+    // Build narration paragraphs from clips (grouped by para index).
+    elNarr.innerHTML="";
+    var curPara=-1,p=null;
+    s.clips.forEach(function(c,idx){
+      if(c.para!==curPara){ p=document.createElement("p"); elNarr.appendChild(p); curPara=c.para; }
+      var span=document.createElement("span");
+      span.className="sent"; span.textContent=c.text+" "; span.dataset.idx=idx;
+      span.addEventListener("click",function(){ state.clip=idx; if(state.playing) playClip(); else paint(); });
+      p.appendChild(span);
+    });
+    updateDots();
+    elTlLabel.textContent="Scene "+(i+1)+" of "+state.manifest.scenes.length+"  ·  "+ACT_NAMES[s.act];
+    elClock.textContent=pad(i+1)+" / "+state.manifest.scenes.length;
+    setScoreAct(s.act);
+    paint(); updateReadout();
+  }
+
+  function clips(){ return scene().clips; }
+  function pad(n){ return (n<10?"0":"")+n; }
+
+  function paint(){
+    var cs=clips();
+    elNarr.querySelectorAll(".sent").forEach(function(el,idx){
+      el.classList.remove("active","spoken");
+      if(!state.playing) return;
+      if(idx<state.clip) el.classList.add("spoken");
+      if(idx===state.clip) el.classList.add("active");
+    });
+    elNarr.classList.toggle("idle",!state.playing);
+    if(state.playing){
+      var active=elNarr.querySelector(".sent.active");
+      if(active){ var r=active.getBoundingClientRect();
+        if(r.top<90||r.bottom>window.innerHeight-150) active.scrollIntoView({behavior:"smooth",block:"center"}); }
+    }
+  }
+  function updateDots(){ dots.forEach(function(d,idx){ d.classList.toggle("current",idx===state.scene);
+    d.classList.toggle("done",idx<state.scene); }); }
+  function updateReadout(){ elRSub.textContent=fmtSub(scene())+" · "+(state.playing?"narrating":"paused"); }
+
+  function playClip(){
+    var cs=clips();
+    if(state.clip>=cs.length){ onSceneEnd(); return; }
+    paint(); updateReadout();
+    audioEl.src=cs[state.clip].file;
+    audioEl.playbackRate=state.speed;
+    var pr=audioEl.play();
+    if(pr&&pr.catch) pr.catch(function(){});
+  }
+  audioEl.addEventListener("ended",function(){
+    if(!state.playing) return;
+    state.clip++;
+    if(state.clip<clips().length) playClip(); else onSceneEnd();
+  });
+
+  function onSceneEnd(){
+    if(state.auto&&state.scene<state.manifest.scenes.length-1){
+      setTimeout(function(){ if(state.playing){ renderScene(state.scene+1); playClip(); } },700);
+    } else { stop(); if(state.scene===state.manifest.scenes.length-1) elRSub.textContent="Fin · Day One"; }
+  }
+
+  function play(){ if(!state.manifest) return; ensureAudio(); state.playing=true;
+    elPlayIcon.setAttribute("d",PAUSE); elPlay.setAttribute("aria-label","Pause");
+    if(state.music) startScore(); playClip(); updateReadout(); }
+  function stop(){ state.playing=false; elPlayIcon.setAttribute("d",PLAY);
+    elPlay.setAttribute("aria-label","Play"); audioEl.pause(); stopScore(); paint(); updateReadout(); }
+  function toggle(){ if(state.playing) stop(); else play(); }
+  function gotoScene(i,keep){ i=Math.max(0,Math.min(state.manifest.scenes.length-1,i));
+    var was=keep&&state.playing; audioEl.pause(); renderScene(i);
+    window.scrollTo({top:0,behavior:"smooth"});
+    if(was){ state.playing=true; playClip(); if(state.music) startScore(); } else if(state.playing) stop(); }
+
+  elPlay.addEventListener("click",toggle);
+  elPrev.addEventListener("click",function(){ if(state.clip>1&&state.playing){ state.clip=0; playClip(); }
+    else gotoScene(state.scene-1,state.playing); });
+  elNext.addEventListener("click",function(){ gotoScene(state.scene+1,state.playing); });
+  elMusic.addEventListener("click",function(){ state.music=!state.music;
+    this.setAttribute("aria-pressed",state.music?"true":"false");
+    if(state.music&&state.playing) startScore(); else stopScore(); });
+  elAuto.addEventListener("click",function(){ state.auto=!state.auto;
+    this.setAttribute("aria-pressed",state.auto?"true":"false"); });
+  elMvol.addEventListener("input",function(){ state.mvol=parseFloat(this.value);
+    if(audio.ctx&&audio.master&&state.playing&&state.music)
+      audio.master.gain.setTargetAtTime(state.mvol,audio.ctx.currentTime,0.3); });
+  elSpeed.addEventListener("input",function(){ state.speed=parseFloat(this.value);
+    elSpeedOut.textContent=state.speed.toFixed(2)+"×"; audioEl.playbackRate=state.speed; });
+  document.addEventListener("keydown",function(e){
+    if(e.target.tagName==="INPUT") return;
+    if(e.code==="Space"){ e.preventDefault(); toggle(); }
+    else if(e.code==="ArrowRight") gotoScene(state.scene+1,state.playing);
+    else if(e.code==="ArrowLeft") gotoScene(state.scene-1,state.playing); });
+
+  // ---- generative score (Web Audio), instrument added per act ----
+  var audio={ctx:null,master:null,timer:null,step:0,act:1};
+  function ensureAudio(){ if(audio.ctx){ if(audio.ctx.state==="suspended") audio.ctx.resume(); return; }
+    var AC=window.AudioContext||window.webkitAudioContext; if(!AC) return;
+    audio.ctx=new AC(); audio.master=audio.ctx.createGain(); audio.master.gain.value=0;
+    audio.master.connect(audio.ctx.destination); }
+  var MOTIF=[220.00,261.63,293.66,329.63,392.00,329.63,293.66,261.63], BASS=110.00;
+  function note(f,t,dur,type,peak,pan){ if(!audio.ctx) return;
+    var o=audio.ctx.createOscillator(),g=audio.ctx.createGain(); o.type=type||"triangle"; o.frequency.value=f;
+    var pnr=audio.ctx.createStereoPanner?audio.ctx.createStereoPanner():null;
+    if(pnr){ pnr.pan.value=pan||0; o.connect(g); g.connect(pnr); pnr.connect(audio.master); }
+    else { o.connect(g); g.connect(audio.master); }
+    g.gain.setValueAtTime(0.0001,t); g.gain.exponentialRampToValueAtTime(peak,t+0.04);
+    g.gain.exponentialRampToValueAtTime(0.0001,t+dur); o.start(t); o.stop(t+dur+0.05); }
+  function tick(){ if(!audio.ctx) return; var t=audio.ctx.currentTime+0.05; var i=audio.step%MOTIF.length; var f=MOTIF[i];
+    note(f,t,1.8,"triangle",0.16,(i%2?0.15:-0.15));
+    if(audio.act>=2&&i%2===0) note(BASS,t,3.2,"sine",0.12,0);
+    if(audio.act>=3&&i%4===2) note(f*2,t+0.25,1.1,"sine",0.07,0.3);
+    if(audio.act>=4&&i%2===1) note(f*1.5,t,1.6,"triangle",0.06,-0.3);
+    audio.step++; }
+  function startScore(){ ensureAudio(); if(!audio.ctx) return; if(audio.ctx.state==="suspended") audio.ctx.resume();
+    audio.master.gain.cancelScheduledValues(audio.ctx.currentTime);
+    audio.master.gain.setTargetAtTime(state.mvol,audio.ctx.currentTime,1.4);
+    if(audio.timer) return; tick(); audio.timer=setInterval(tick,1500); }
+  function stopScore(){ if(!audio.ctx) return; audio.master.gain.setTargetAtTime(0.0001,audio.ctx.currentTime,0.5);
+    if(audio.timer){ clearInterval(audio.timer); audio.timer=null; } }
+  function setScoreAct(a){ audio.act=Math.max(1,a); if(state.playing&&state.music&&!audio.timer) startScore(); }
+})();
+</script>
+</body>
+</html>
